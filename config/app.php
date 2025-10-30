@@ -12,8 +12,8 @@ const DOCUMENTOS_USUARIOS = ["DUI", "DNI", "Cedula", "Licencia", "Pasaporte", "O
 const PRODUCTO_UNIDAD = ["Unidad", "Libra", "Kilogramo", "Caja", "Paquete", "Lata", "Galon", "Botella", "Tira", "Sobre", "Bolsa", "Saco", "Tarjeta", "Otro"];
 
 /*----------  Configuración de moneda  ----------*/
-const MONEDA_SIMBOLO = "$";
-const MONEDA_NOMBRE = "USD";
+const MONEDA_SIMBOLO = "S/.";
+const MONEDA_NOMBRE = "PEN";
 const MONEDA_DECIMALES = "2";
 const MONEDA_SEPARADOR_MILLAR = ",";
 const MONEDA_SEPARADOR_DECIMAL = ".";
