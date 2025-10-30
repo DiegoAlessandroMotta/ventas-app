@@ -21,6 +21,10 @@ SET time_zone = "+00:00";
 -- Base de datos: `ventas`
 --
 
+create database ventas;
+use ventas;
+
+
 -- --------------------------------------------------------
 
 --

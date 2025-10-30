@@ -1,6 +1,6 @@
 /*Mostrar ocultar menu principal*/
 let btn_menu=document.getElementById('btn-menu');
-btn_menu.addEventListener("click", function(e){
+btn_menu?.addEventListener("click", function(e){
     e.preventDefault();
 
     let navLateral=document.getElementById('navLateral');
@@ -17,7 +17,7 @@ btn_menu.addEventListener("click", function(e){
 
 /*Mostrar y ocultar submenus*/
 let btn_subMenu=document.querySelectorAll(".btn-subMenu");
-btn_subMenu.forEach(subMenu => {
+btn_subMenu?.forEach(subMenu => {
     subMenu.addEventListener("click", function(e){
 
         e.preventDefault();
