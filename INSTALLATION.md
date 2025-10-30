@@ -16,12 +16,23 @@
    - **Local**: `C:\xampp\htdocs\ventas-app\` o `/var/www/html/ventas-app/`
    - **Remoto**: Suba los archivos al directorio público de su hosting
 
-#### 2. Configuración de Base de Datos
+#### 2. 🗃️ Configuración de Base de Datos
+
+##### Opción A: Migración Automática (Recomendado)
+
+1. Configure primero las variables de entorno (ver paso 3.1)
+2. Ejecute la migración automática:
+   - **Terminal/Consola**: `php migrate.php`
+   - **Navegador Web**: Acceda a `http://su-servidor/ventas-app/migrate-web.php`
+
+##### Opción B: Importación Manual
 
 1. Acceda a phpMyAdmin o su gestor de MySQL preferido
 2. Cree una nueva base de datos con el nombre de su elección
 3. Seleccione la base de datos creada
 4. Importe el archivo SQL ubicado en: `DB/ventas.sql`
+
+> 💡 **Recomendación**: Use la migración automática para una instalación más rápida y confiable
 
 #### 3. Configuración de Archivos
 

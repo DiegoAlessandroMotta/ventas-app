@@ -1,6 +1,7 @@
 <?php
 
 require_once "./config/env.php";
+require_once "./config/app.php";
 require_once "./autoload.php";
 
 /*---------- Iniciando sesion ----------*/
@@ -59,7 +60,7 @@ if (isset($_GET['views'])) {
 
                 require_once $vista;
 
-                require_once "./app/views/inc/footer.php";
+                // require_once "./app/views/inc/footer.php";
                 ?>
             </section>
         </main>
